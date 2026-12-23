@@ -1,0 +1,19 @@
+
+/* Navigation and reading rhythm */
+html{-webkit-text-size-adjust:100%}
+h1,h2{text-wrap:balance}
+p,li{text-wrap:pretty}
+a.enquire{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+button,a,input,summary{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media (max-width:720px){input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,1em)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+.hero h1{font-size:clamp(62px,6.6vw,116px);letter-spacing:-.055em;line-height:1.08}
+.hero h1 span{display:block;font-size:.49em;letter-spacing:-.025em;color:#8b412d;margin-top:9px}
+.hero__text .field{font-size:17px;line-height:1.42;border-radius:6px;min-height:100px;resize:vertical}
+.hero__text .field:focus{border-color:#8b412d}
+.hero__text .starter__row .btn{border-radius:8px}
+.hero__text .starter__row{gap:12px 20px}
+.hero__text .starter__row .link{text-underline-offset:4px}
+@media(max-width:650px){.hero__text .starter__row .btn{padding:13px 17px}.hero__text .starter__row{font-size:16px;gap:12px}.hero__text .lead{font-size:17px}}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ольга, личный ассистент: связь в Telegram</title>
+<title>Ольга — личный ассистент. Обсудить задачу</title>
 <meta name="description" content="Ольга — личный ассистент. Опишите задачу в форме, и сайт откроет чат @Olga_assistant с готовым текстом. Условия Ольга называет в переписке.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#ece5d8">
@@ -12,13 +12,13 @@
 <meta property="og:description" content="Ольга — личный ассистент. Опишите задачу в форме, и сайт откроет чат @Olga_assistant с готовым текстом. Условия Ольга называет в переписке.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23b5533c' d='M46 14h12a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H46z'/%3E%3Crect x='6' y='6' width='44' height='52' rx='5' fill='%231d2433'/%3E%3Cpath d='M16 22h24M16 32h24M16 42h14' stroke='%23f7f3ec' stroke-width='4'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=PT+Serif:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="site.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/"}}</script>
-<script type="module" src="site.js"></script>
-</head>
+
+
+
+<link rel="stylesheet" href="site.css?v=media2">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
+<script defer src="offline.js"></script>
+<link rel="stylesheet" href="fonts/local.css"><link rel="stylesheet" href="finish.css"></head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="head" data-header>
@@ -38,13 +38,13 @@
 
 <section class="wrap hero">
   <div class="hero__text">
-    <h1>Ольга&nbsp;— личный ассистент. <span>Связь в&nbsp;Telegram</span></h1>
-    <p class="lead">Напишите, что нужно сделать и к какому дню. Форма соберёт из этого сообщение для чата @Olga_assistant.</p>
+    <h1>Ольга<span>Личный ассистент</span></h1>
+    <p class="lead">Опишите задачу в двух словах. Я уточню детали и согласую с вами срок и стоимость в Telegram.</p>
     <div class="starter">
       <label class="label" for="starter">Что нужно сделать</label>
-      <textarea class="field" id="starter" rows="2" maxlength="700" data-starter></textarea>
+      <textarea class="field" id="starter" rows="2" maxlength="700" data-starter placeholder="Например, собрать цены пяти поставщиков в таблицу к пятнице"></textarea>
       <div class="starter__row">
-        <a class="btn" href="task.html">Передать задачу</a>
+        <a class="btn" href="task.html">Уточнить детали</a>
         <a class="link" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer">Написать Ольге</a>
       </div>
     </div>
@@ -61,8 +61,8 @@
 <section class="sec">
   <div class="wrap sec__grid">
     <div class="sec__side">
-      <h2>Описание, которое можно передать</h2>
-      <p>Задача здесь условная. Важно устройство: пять строк, и у каждой своё дело.</p>
+      <h2>Пример задачи</h2>
+      <p>Допустим, нужно перенести рукописные рецепты в документ. Вот что стоит прислать вместе с фотографиями.</p>
       <a class="link" href="checklist.html">Открыть памятку</a>
     </div>
     <dl class="letter" data-reveal="up">
@@ -77,20 +77,20 @@
 
 <section class="sec">
   <div class="wrap">
-    <h2>Путь описания от формы до ответа</h2>
+    <h2>Как договориться о работе</h2>
     <ol class="path">
       <li><h3>Вы заполняете форму</h3><p>Рядом сразу виден текст будущего сообщения. Черновик хранится в вашем браузере.</p></li>
       <li><h3>Открывается ваш Telegram</h3><p>Текст уже стоит в поле ввода. Его можно поправить, отправляете вы сами.</p></li>
-      <li><h3>Ольга отвечает в чате</h3><p>Там же она скажет, возьмётся ли за задачу и на каких условиях.</p></li>
+      <li><h3>Ответ в Telegram</h3><p>Там же она скажет, возьмётся ли за задачу и на каких условиях.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap sec__grid">
-    <div class="sec__side"><h2>Вопросы о&nbsp;сайте и форме</h2></div>
+    <div class="sec__side"><h2>Частые вопросы</h2></div>
     <div class="faq" data-accordion="single">
-        <div><h3><button type="button" data-acc-btn aria-controls="q1" aria-expanded="true">Где посмотреть услуги и цены?<i class="plus" aria-hidden="true"></i></button></h3><div id="q1" data-acc-panel data-open><div><p>На сайте их нет. Опишите свою задачу: условия Ольга называет в переписке.</p></div></div></div>
+        <div><h3><button type="button" data-acc-btn aria-controls="q1" aria-expanded="true">Где посмотреть услуги и цены?<i class="plus" aria-hidden="true"></i></button></h3><div id="q1" data-acc-panel data-open><div><p>Стоимость зависит от объёма и срока. Обсудим их до начала работы.</p></div></div></div>
         <div><h3><button type="button" data-acc-btn aria-controls="q2" aria-expanded="false">Как передать файлы?<i class="plus" aria-hidden="true"></i></button></h3><div id="q2" data-acc-panel><div><p>Прикрепите их в чате следующим сообщением, сразу после описания. В форме есть отметка, что файлы будут.</p></div></div></div>
         <div><h3><button type="button" data-acc-btn aria-controls="q3" aria-expanded="false">Кто видит то, что я пишу в форме?<i class="plus" aria-hidden="true"></i></button></h3><div id="q3" data-acc-panel><div><p>Пока вы не отправили сообщение в Telegram, текст остаётся в вашем браузере. Кнопка «Очистить форму» удаляет его.</p></div></div></div>
         <div><h3><button type="button" data-acc-btn aria-controls="q4" aria-expanded="false">Можно обойтись без формы?<i class="plus" aria-hidden="true"></i></button></h3><div id="q4" data-acc-panel><div><p>Да. Напишите в чат @Olga_assistant своими словами, форма нужна только для порядка.</p></div></div></div>
@@ -110,7 +110,7 @@
       <li><a href="task.html">Передать задачу</a></li>
       <li><a href="checklist.html">Памятка</a></li>
     </ul>
-    <p class="foot__beta">Бета-версия сайта. Сведения взяты из открытого профиля в Telegram; условия работы называет Ольга.</p>
+    <p class="foot__beta">Срок и стоимость работы согласуем в переписке.</p>
   </div>
 </footer>
 <a class="fab" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.1 18.7 19.3c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5L18 6.200c.4-.4-.1-.6-.6-.2L6.200 13 1.400 11.500c-1-.3-1-1 .2-1.500L20.500 2.700c.9-.3 1.700.2 1.400 1.400z"/></svg></a>

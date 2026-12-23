@@ -1,6 +1,6 @@
 /* ==== STAGE (технический запуск three.js r186; этот блок не редактировать, сцена — ниже метки /STAGE) ==== */
 import * as THREE from 'three';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RoomEnvironment } from 'three/addons/RoomEnvironment.js';
 
 /* createStage(host, opts) -> stage
    opts: fov, near, far, cameraPosition [x,y,z], exposure, shadows (bool), env (false = без окружения), envIntensity, maxDpr, background
@@ -166,7 +166,7 @@ export function createStage(host, o = {}) {
 }
 /* ==== /STAGE ==== */
 
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { RoundedBoxGeometry } from 'three/addons/RoundedBoxGeometry.js';
 
 const C = { paper: 0xfbf6ea, card: 0xf2e3c4, cardEdge: 0xe4d2ad, ink: 0x1d2433, tab: 0xb5533c, done: 0x3d6b55, sand: 0xc7b999, slate: 0x68748c };
 const PX = 400;                       /* точек холста на единицу сцены */

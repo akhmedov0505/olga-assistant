@@ -12,13 +12,13 @@
 <meta property="og:description" content="Форма собирает описание задачи: что сделать, к какому дню, что уже есть и как вернуть результат. Готовый текст открывается в чате @Olga_assistant.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23b5533c' d='M46 14h12a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H46z'/%3E%3Crect x='6' y='6' width='44' height='52' rx='5' fill='%231d2433'/%3E%3Cpath d='M16 22h24M16 32h24M16 42h14' stroke='%23f7f3ec' stroke-width='4'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=PT+Serif:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="site.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/"}}</script>
-<script type="module" src="site.js"></script>
-</head>
+
+
+
+<link rel="stylesheet" href="site.css?v=media2">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
+<script defer src="offline.js"></script>
+<link rel="stylesheet" href="fonts/local.css"><link rel="stylesheet" href="finish.css"></head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="head" data-header>
@@ -40,7 +40,7 @@
 <div>
 <div class="top">
   <h1>Передать задачу Ольге</h1>
-  <p class="lead">Обязательна только первая строка. Возьмётся ли Ольга за задачу и на каких условиях, она ответит в чате.</p>
+  <p class="lead">Напишите, какой результат вам нужен. Остальные поля можно пропустить. Перед отправкой проверьте сообщение.</p>
 </div>
   <form class="form" id="task-form" data-tg-form data-tg="Olga_assistant" data-title="Здравствуйте, Ольга. Описание задачи с сайта">
     <div>
@@ -139,7 +139,7 @@
       <li><a href="task.html">Передать задачу</a></li>
       <li><a href="checklist.html">Памятка</a></li>
     </ul>
-    <p class="foot__beta">Бета-версия сайта. Сведения взяты из открытого профиля в Telegram; условия работы называет Ольга.</p>
+    <p class="foot__beta">Срок и стоимость работы согласуем в переписке.</p>
   </div>
 </footer>
 <a class="fab" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.1 18.7 19.3c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5L18 6.200c.4-.4-.1-.6-.6-.2L6.200 13 1.400 11.500c-1-.3-1-1 .2-1.500L20.500 2.700c.9-.3 1.700.2 1.400 1.400z"/></svg></a>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru" data-site="olga-assistant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Памятка: как описать задачу для передачи</title>
+<meta name="description" content="Шесть пунктов описания задачи с формулировками до и после: результат, срок, исходные данные, ограничения, доступы, вид результата. Ответы переносятся в форму.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ece5d8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Памятка: как описать задачу для передачи">
+<meta property="og:description" content="Шесть пунктов описания задачи с формулировками до и после: результат, срок, исходные данные, ограничения, доступы, вид результата. Ответы переносятся в форму.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23b5533c' d='M46 14h12a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H46z'/%3E%3Crect x='6' y='6' width='44' height='52' rx='5' fill='%231d2433'/%3E%3Cpath d='M16 22h24M16 32h24M16 42h14' stroke='%23f7f3ec' stroke-width='4'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=PT+Serif:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="site.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="head" data-header>
+  <div class="wrap head__in">
+    <a class="brand" href="index.html"><b>Ольга</b><span>личный ассистент</span></a>
+    <nav class="nav" id="nav" data-nav aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="task.html">Передать задачу</a>
+      <a href="checklist.html">Памятка</a>
+      <a class="btn nav__chat" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer">Написать Ольге</a>
+    </nav>
+    <a class="btn btn--line btn--small head__chat" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer">Написать Ольге</a>
+    <button class="burger" type="button" data-nav-toggle aria-controls="nav" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap desk">
+<div>
+<div class="top">
+  <h1>Как описать задачу, чтобы её можно было передать</h1>
+  <p class="lead">Шесть пунктов на одной задаче: человеку нужна книжная полка. Это общие правила, они годятся для любого исполнителя. Под каждым пунктом можно сразу записать свою формулировку.</p>
+</div>
+  <ol class="memo" data-memo>
+    <li id="p-what" data-item="what">
+      <h2>Результат</h2>
+      <p>Назовите, что должно появиться в конце: документ, список, бронь, купленная вещь. У&nbsp;слов «заняться» и «посмотреть» конца нет, поэтому непонятно, когда остановиться.</p>
+      <dl class="pair"><div><dt>Расплывчато</dt><dd>Посмотреть полки для книг</dd></div><div><dt>Точно</dt><dd>Найти три книжные полки и прислать ссылки, чтобы я выбрала одну</dd></div></dl>
+      <div class="own">
+        <label class="label" for="m-what">Результат вашей задачи</label>
+        <textarea class="field" id="m-what" rows="2" maxlength="700"></textarea>
+        <label class="check"><input type="checkbox">Пункт готов</label>
+      </div>
+    </li>
+    <li id="p-date" data-item="date">
+      <h2>Срок</h2>
+      <p>«Поскорее» каждый понимает по-своему. Поставьте день, а если важен час, допишите и его. Полезно объяснить, от чего зависит дата: тогда видно, есть ли запас.</p>
+      <dl class="pair"><div><dt>Расплывчато</dt><dd>Побыстрее, пожалуйста</dd></div><div><dt>Точно</dt><dd>К четвергу, 19:00. В пятницу утром я оформляю заказ</dd></div></dl>
+      <div class="own">
+        <label class="label" for="m-date">К какому дню нужно</label>
+        <input class="field" type="date" id="m-date">
+        <label class="check"><input type="checkbox">Пункт готов</label>
+      </div>
+    </li>
+    <li id="p-have" data-item="have">
+      <h2>Что уже есть</h2>
+      <p>Перечислите всё, что вы собрали: размеры, ссылки, фотографии, прошлую переписку. Иначе эту работу проделают второй раз.</p>
+      <dl class="pair"><div><dt>Расплывчато</dt><dd>Размеры я где-то записывала</dd></div><div><dt>Точно</dt><dd>Стена 120 см, потолок 270 см. Фото комнаты пришлю следующим сообщением</dd></div></dl>
+      <div class="own">
+        <label class="label" for="m-have">Ваши исходные данные</label>
+        <textarea class="field" id="m-have" rows="2" maxlength="500"></textarea>
+        <label class="check"><input type="checkbox">Пункт готов</label>
+      </div>
+    </li>
+    <li id="p-limits" data-item="limits">
+      <h2>Ограничения</h2>
+      <p>Запишите, что точно не подойдёт и какие решения вы оставляете за собой. Одного запрета часто достаточно, чтобы отсеять половину вариантов.</p>
+      <dl class="pair"><div><dt>Расплывчато</dt><dd>Что-нибудь нормальное</dd></div><div><dt>Точно</dt><dd>Ширина до 110 см, белая или под дуб, без стеклянных дверец. Без меня ничего не оплачивать</dd></div></dl>
+      <div class="own">
+        <label class="label" for="m-limits">Ограничения вашей задачи</label>
+        <textarea class="field" id="m-limits" rows="2" maxlength="250"></textarea>
+        <label class="check"><input type="checkbox">Пункт готов</label>
+      </div>
+    </li>
+    <li id="p-access" data-item="access">
+      <h2>Доступы</h2>
+      <p>Назовите сервис, в который придётся войти, а способ входа обсудите отдельно. Пароли, коды из СМС и данные карты в описании задачи не нужны.</p>
+      <dl class="pair"><div><dt>Расплывчато</dt><dd>Пароль от магазина напишу прямо здесь</dd></div><div><dt>Точно</dt><dd>Понадобится список избранного в интернет-магазине. Могу открыть его по ссылке</dd></div></dl>
+      <div class="own">
+        <label class="label" for="m-access">Куда понадобится доступ</label>
+        <textarea class="field" id="m-access" rows="2" maxlength="250"></textarea>
+        <label class="check"><input type="checkbox">Пункт готов</label>
+      </div>
+    </li>
+    <li id="p-result" data-item="result">
+      <h2>Вид результата</h2>
+      <p>Скажите, в каком виде вам удобно получить готовое и куда его прислать. Если нужны промежуточные отчёты, договоритесь о них сразу.</p>
+      <dl class="pair"><div><dt>Расплывчато</dt><dd>Потом расскажете</dd></div><div><dt>Точно</dt><dd>Таблица: ссылка, размеры, цена, срок доставки. Прислать в этот чат</dd></div></dl>
+      <div class="own">
+        <label class="label" for="m-result">Как удобно получить результат</label>
+        <textarea class="field" id="m-result" rows="2" maxlength="200"></textarea>
+        <label class="check"><input type="checkbox">Пункт готов</label>
+      </div>
+    </li>
+  </ol>
+</div>
+  <aside class="desk__side" aria-label="Чек-лист">
+    <div class="card">
+      <h2>Чек-лист описания</h2>
+      <p data-count role="status">Готово 0 из 6</p>
+      <ol class="card__list">
+        <li data-row="what"><a href="#p-what"><span>Результат<span class="sr-only"></span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.500 8 16 17 5"/></svg></a></li>
+        <li data-row="date"><a href="#p-date"><span>Срок<span class="sr-only"></span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.500 8 16 17 5"/></svg></a></li>
+        <li data-row="have"><a href="#p-have"><span>Что уже есть<span class="sr-only"></span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.500 8 16 17 5"/></svg></a></li>
+        <li data-row="limits"><a href="#p-limits"><span>Ограничения<span class="sr-only"></span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.500 8 16 17 5"/></svg></a></li>
+        <li data-row="access"><a href="#p-access"><span>Доступы<span class="sr-only"></span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.500 8 16 17 5"/></svg></a></li>
+        <li data-row="result"><a href="#p-result"><span>Вид результата<span class="sr-only"></span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.500 8 16 17 5"/></svg></a></li>
+      </ol>
+      <a class="btn" href="task.html">Перенести в форму</a>
+      <p class="note">Записанные формулировки уже будут стоять в полях.</p>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <p>Telegram Ольги</p>
+      <a class="foot__chat" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer">@Olga_assistant</a>
+    </div>
+    <ul class="foot__links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="task.html">Передать задачу</a></li>
+      <li><a href="checklist.html">Памятка</a></li>
+    </ul>
+    <p class="foot__beta">Бета-версия сайта. Сведения взяты из открытого профиля в Telegram; условия работы называет Ольга.</p>
+  </div>
+</footer>
+<a class="fab" href="https://t.me/Olga_assistant" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.1 18.7 19.3c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5L18 6.200c.4-.4-.1-.6-.6-.2L6.200 13 1.400 11.500c-1-.3-1-1 .2-1.500L20.500 2.700c.9-.3 1.700.2 1.400 1.400z"/></svg></a>
+</body>
+</html>
